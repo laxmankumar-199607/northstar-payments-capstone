@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+data/raw/*.csv
+artifacts/*.joblib
+artifacts/*.pt
+artifacts/*.jsonl
+.pytest_cache/

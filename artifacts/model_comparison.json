@@ -1,0 +1,162 @@
+{
+  "DummyBaseline": {
+    "val_metrics": {
+      "threshold": 0.5,
+      "pr_auc": 0.0013,
+      "roc_auc": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "tn": 22471,
+      "fn": 29
+    },
+    "test_metrics": {
+      "threshold": 0.5,
+      "pr_auc": 0.0013,
+      "roc_auc": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "tn": 22471,
+      "fn": 29
+    }
+  },
+  "LogisticRegression": {
+    "val_metrics": {
+      "threshold": 0.9985,
+      "pr_auc": 0.9605,
+      "roc_auc": 0.9999,
+      "precision": 0.9259,
+      "recall": 0.8621,
+      "f1": 0.8929,
+      "tp": 25,
+      "fp": 2,
+      "tn": 22469,
+      "fn": 4
+    },
+    "test_metrics": {
+      "threshold": 0.9985,
+      "pr_auc": 0.8695,
+      "roc_auc": 0.9654,
+      "precision": 0.95,
+      "recall": 0.6552,
+      "f1": 0.7755,
+      "tp": 19,
+      "fp": 1,
+      "tn": 22470,
+      "fn": 10
+    }
+  },
+  "RandomForest": {
+    "val_metrics": {
+      "threshold": 0.73,
+      "pr_auc": 1.0,
+      "roc_auc": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 29,
+      "fp": 0,
+      "tn": 22471,
+      "fn": 0
+    },
+    "test_metrics": {
+      "threshold": 0.73,
+      "pr_auc": 0.9968,
+      "roc_auc": 1.0,
+      "precision": 1.0,
+      "recall": 0.931,
+      "f1": 0.9643,
+      "tp": 27,
+      "fp": 0,
+      "tn": 22471,
+      "fn": 2
+    }
+  },
+  "HistGradientBoosting": {
+    "val_metrics": {
+      "threshold": 0.9854,
+      "pr_auc": 1.0,
+      "roc_auc": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 29,
+      "fp": 0,
+      "tn": 22471,
+      "fn": 0
+    },
+    "test_metrics": {
+      "threshold": 0.9854,
+      "pr_auc": 0.9559,
+      "roc_auc": 0.9828,
+      "precision": 1.0,
+      "recall": 0.8966,
+      "f1": 0.9455,
+      "tp": 26,
+      "fp": 0,
+      "tn": 22471,
+      "fn": 3
+    }
+  },
+  "PyTorch_MLP": {
+    "val_metrics": {
+      "threshold": 0.9738,
+      "pr_auc": 0.9435,
+      "roc_auc": 0.9992,
+      "precision": 0.9286,
+      "recall": 0.8966,
+      "f1": 0.9123,
+      "tp": 26,
+      "fp": 2,
+      "tn": 22469,
+      "fn": 3
+    },
+    "test_metrics": {
+      "threshold": 0.9738,
+      "pr_auc": 0.8095,
+      "roc_auc": 0.9638,
+      "precision": 0.9412,
+      "recall": 0.5517,
+      "f1": 0.6957,
+      "tp": 16,
+      "fp": 1,
+      "tn": 22470,
+      "fn": 13
+    },
+    "training_history": {
+      "train_loss": [
+        0.2391,
+        0.0674,
+        0.0513,
+        0.0483,
+        0.0389,
+        0.038,
+        0.0326,
+        0.0345,
+        0.0317,
+        0.0297,
+        0.026,
+        0.026
+      ],
+      "val_loss": [
+        0.0531,
+        0.0411,
+        0.0326,
+        0.0331,
+        0.0207,
+        0.025,
+        0.0203,
+        0.0198,
+        0.0221,
+        0.0186,
+        0.0205,
+        0.0257
+      ]
+    }
+  }
+}

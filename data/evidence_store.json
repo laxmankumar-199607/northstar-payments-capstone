@@ -1,0 +1,67 @@
+{
+  "CASE-1001": {
+    "transaction": {
+      "step": 212,
+      "type": "TRANSFER",
+      "amount": 485000.0,
+      "oldbalanceOrg": 485000.0,
+      "newbalanceOrig": 0.0,
+      "oldbalanceDest": 0.0,
+      "newbalanceDest": 0.0
+    },
+    "evidence": [
+      {
+        "source_id": "EV-1001-A",
+        "category": "Velocity Check",
+        "detail": "Origin account initiated full-balance TRANSFER immediately following session login."
+      },
+      {
+        "source_id": "EV-1001-B",
+        "category": "Counterparty Profile",
+        "detail": "Destination account has zero prior transaction history in the synthetic ledger."
+      }
+    ]
+  },
+  "CASE-1002": {
+    "transaction": {
+      "step": 45,
+      "type": "PAYMENT",
+      "amount": 120.50,
+      "oldbalanceOrg": 5400.0,
+      "newbalanceOrig": 5279.50,
+      "oldbalanceDest": 12000.0,
+      "newbalanceDest": 12120.50
+    },
+    "evidence": [
+      {
+        "source_id": "EV-1002-A",
+        "category": "Behavioral Baseline",
+        "detail": "Transaction amount and merchant payment category align with historical account activity."
+      }
+    ]
+  },
+  "CASE-1003": {
+    "transaction": {
+      "step": 510,
+      "type": "CASH_OUT",
+      "amount": 92000.0,
+      "oldbalanceOrg": 92000.0,
+      "newbalanceOrig": 0.0,
+      "oldbalanceDest": 1500.0,
+      "newbalanceDest": 93500.0
+    },
+    "evidence": []
+  },
+  "CASE-1004": {
+    "transaction": {
+      "step": 123,
+      "type": "CASH_OUT",
+      "amount": 920000.0,
+      "oldbalanceOrg": 92000.0,
+      "newbalanceOrig": 0.0,
+      "oldbalanceDest": 1500.0,
+      "newbalanceDest": 93500.0
+    },
+    "evidence": []
+  }
+}
